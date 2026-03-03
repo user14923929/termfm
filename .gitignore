@@ -1,0 +1,14 @@
+# Сборка
+/build/
+/CMakeFiles/
+/Makefile
+/CMakeCache.txt
+
+# IDE
+*.swp
+*.sublime-project
+*.sublime-workspace
+*.vscode/
+
+# Файлы ОС
+*.DS_Store
